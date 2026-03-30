@@ -1,0 +1,8 @@
+{
+  "name": "SafeGuard: Women's Safety",
+  "description": "A modern safety companion app for wearable devices, featuring one-tap SOS, live location tracking, and voice-activated alerts.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
